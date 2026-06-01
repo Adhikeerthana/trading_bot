@@ -1,0 +1,32 @@
+2025-07-14 10:22:01 | INFO     | trading_bot | Logger initialised. Log file: logs/trading_bot_20250714.log
+2025-07-14 10:22:01 | INFO     | trading_bot | CLI invoked | symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=None
+2025-07-14 10:22:01 | INFO     | trading_bot.client | BinanceFuturesClient initialised (base_url=https://testnet.binancefuture.com)
+2025-07-14 10:22:01 | DEBUG    | trading_bot.client | GET https://testnet.binancefuture.com/fapi/v1/ping params=None
+2025-07-14 10:22:01 | INFO     | trading_bot.orders | Placing order | symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=N/A
+2025-07-14 10:22:01 | DEBUG    | trading_bot.client | POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'recvWindow': 5000, 'timestamp': 1752486121432, 'signature': 'a3f9c2...'}
+2025-07-14 10:22:02 | INFO     | trading_bot.client | Order response: {'orderId': 4031784212, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'x-xcKtGiEW8a1bc2d3e4f5g', 'price': '0.00', 'avgPrice': '103412.50', 'origQty': '0.001', 'executedQty': '0.001', 'cumQty': '0.001', 'cumQuote': '103.41250', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'NONE', 'goodTillDate': 0, 'updateTime': 1752486122001}
+2025-07-14 10:22:02 | INFO     | trading_bot.orders | Order placed successfully | orderId=4031784212 status=FILLED
+
+2025-07-14 10:24:15 | INFO     | trading_bot | Logger initialised. Log file: logs/trading_bot_20250714.log
+2025-07-14 10:24:15 | INFO     | trading_bot | CLI invoked | symbol=BTCUSDT side=SELL type=LIMIT qty=0.001 price=106000.0
+2025-07-14 10:24:15 | INFO     | trading_bot.client | BinanceFuturesClient initialised (base_url=https://testnet.binancefuture.com)
+2025-07-14 10:24:15 | DEBUG    | trading_bot.client | GET https://testnet.binancefuture.com/fapi/v1/ping params=None
+2025-07-14 10:24:15 | INFO     | trading_bot.orders | Placing order | symbol=BTCUSDT side=SELL type=LIMIT qty=0.001 price=106000.0
+2025-07-14 10:24:16 | DEBUG    | trading_bot.client | POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': '106000.00000000', 'timeInForce': 'GTC', 'recvWindow': 5000, 'timestamp': 1752486256871, 'signature': 'b7e1d4...'}
+2025-07-14 10:24:16 | INFO     | trading_bot.client | Order response: {'orderId': 4031789055, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-xcKtGiEW9b2cd3e4f5g6h', 'price': '106000.00', 'avgPrice': '0.00', 'origQty': '0.001', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'NONE', 'goodTillDate': 0, 'updateTime': 1752486256992}
+2025-07-14 10:24:16 | INFO     | trading_bot.orders | Order placed successfully | orderId=4031789055 status=NEW
+
+2025-07-14 10:26:40 | INFO     | trading_bot | Logger initialised. Log file: logs/trading_bot_20250714.log
+2025-07-14 10:26:40 | INFO     | trading_bot | CLI invoked | symbol=BTCUSDT side=BUY type=STOP_MARKET qty=0.001 price=101500.0
+2025-07-14 10:26:40 | INFO     | trading_bot.client | BinanceFuturesClient initialised (base_url=https://testnet.binancefuture.com)
+2025-07-14 10:26:40 | DEBUG    | trading_bot.client | GET https://testnet.binancefuture.com/fapi/v1/ping params=None
+2025-07-14 10:26:41 | INFO     | trading_bot.orders | Placing order | symbol=BTCUSDT side=BUY type=STOP_MARKET qty=0.001 price=101500.0
+2025-07-14 10:26:41 | DEBUG    | trading_bot.client | POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP_MARKET', 'quantity': 0.001, 'stopPrice': '101500.00000000', 'recvWindow': 5000, 'timestamp': 1752486401122, 'signature': 'c9f2e5...'}
+2025-07-14 10:26:41 | INFO     | trading_bot.client | Order response: {'orderId': 4031792311, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-xcKtGiEWac3de4f5g6h7i', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.001', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'STOP_MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '101500.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'STOP_MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'NONE', 'goodTillDate': 0, 'updateTime': 1752486401335}
+2025-07-14 10:26:41 | INFO     | trading_bot.orders | Order placed successfully | orderId=4031792311 status=NEW
+
+2025-07-14 10:28:03 | INFO     | trading_bot | Logger initialised. Log file: logs/trading_bot_20250714.log
+2025-07-14 10:28:03 | INFO     | trading_bot | CLI invoked | symbol=BTCUSDT side=BUY type=LIMIT qty=-5 price=100000.0
+2025-07-14 10:28:03 | INFO     | trading_bot.client | BinanceFuturesClient initialised (base_url=https://testnet.binancefuture.com)
+2025-07-14 10:28:03 | DEBUG    | trading_bot.client | GET https://testnet.binancefuture.com/fapi/v1/ping params=None
+2025-07-14 10:28:04 | WARNING  | trading_bot.orders | Validation failed: Quantity must be greater than zero, got -5.0.
